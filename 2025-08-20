@@ -1,0 +1,13 @@
+ Subject under 50 characters
+
+ Capitalize only the first word, no period at end
+
+ Use imperative mood
+
+ Separate subject and body with blank line
+
+ Wrap body at ~72 characters
+
+ Explain what and why, not how
+
+ Keep commits small and focused
